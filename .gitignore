@@ -1,0 +1,34 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.ruff_cache/
+
+# Raw & generated datasets (large files)
+MaskFaceDataset.zip
+data/
+dataset_yolo/
+
+# Base pretrained weights & training run artifacts (keep best.pt for demo app)
+yolo11n.pt
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/mask_yolo11n/
+runs/detect/mask_yolo11n/*
+!runs/detect/mask_yolo11n/weights/
+runs/detect/mask_yolo11n/weights/*
+!runs/detect/mask_yolo11n/weights/best.pt
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+~$*.docx
+*.folio-lock

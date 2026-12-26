@@ -1,0 +1,41 @@
+{
+  "weights_path": "runs\\detect\\mask_yolo11n\\weights\\best.pt",
+  "num_test_images": 125,
+  "overall": {
+    "precision": 0.935,
+    "recall": 0.8221,
+    "f1": 0.8749,
+    "map50": 0.9029,
+    "map50_95": 0.5854
+  },
+  "per_class": {
+    "with_mask": {
+      "precision": 0.953,
+      "recall": 0.907,
+      "f1": 0.9294,
+      "map50": 0.9468,
+      "map50_95": 0.6673
+    },
+    "without_mask": {
+      "precision": 0.9171,
+      "recall": 0.7373,
+      "f1": 0.8174,
+      "map50": 0.8589,
+      "map50_95": 0.5036
+    }
+  },
+  "speed": {
+    "val_preprocess_ms": 0.96,
+    "val_inference_ms": 7.29,
+    "val_postprocess_ms": 1.57,
+    "val_total_ms": 9.83,
+    "fps": 101.7,
+    "single_image_avg_ms": 17.65
+  },
+  "plots": {
+    "training_curves": "artifacts\\eval\\training_curves.png",
+    "confusion_matrix": "artifacts\\eval\\confusion_matrix.png",
+    "pr_curve": "artifacts\\eval\\pr_curve.png",
+    "f1_curve": "artifacts\\eval\\f1_curve.png"
+  }
+}

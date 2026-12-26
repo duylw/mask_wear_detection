@@ -1,0 +1,25 @@
+1. Xây dựng mô hình Object Detection để phát hiện tình trạng đeo khẩu trang.
+
+2. Phân loại đối tượng trong ảnh thành 2 lớp: with_mask – đeo khẩu trang đúng without_mask – không đeo khẩu trang
+
+3. Thử nghiệm mô hình trên ảnh mới và phân tích kết quả
+
+4. Báo cáo(5-10 trang) cần có:
+
+•Giới thiệu bài toán
+
+•Mô tả datase
+
+•Kiến trúc mô hình dùng
+
+•Quy trình huấn luyện
+
+•Kết quả đánh giá
+
+•Hình minh họa dự đoán
+
+•Nhận xét & hạn chế
+
+•Đề xuất cải thiện
+
+5. Option (Nâng cao): có thể build 1 ứng dụng prototype đơn giản cho phép upload ảnh và dò tìm người đeo khẩu trang trong ảnh.

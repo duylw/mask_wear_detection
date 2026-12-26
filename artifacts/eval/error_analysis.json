@@ -1,0 +1,110 @@
+{
+  "conf_threshold": 0.25,
+  "iou_threshold": 0.5,
+  "per_class_counts": {
+    "with_mask": {
+      "tp": 520,
+      "fp": 59,
+      "fn": 39
+    },
+    "without_mask": {
+      "tp": 70,
+      "fp": 19,
+      "fn": 20
+    }
+  },
+  "total_counts": {
+    "tp": 590,
+    "fp": 78,
+    "fn": 59
+  },
+  "zero_error_images": 74,
+  "images_with_errors": 51,
+  "top_error_images": [
+    {
+      "filename": "maksssksksss424.png",
+      "num_gt": 21,
+      "num_pred": 32,
+      "tp": 19,
+      "fp": 13,
+      "fn": 2
+    },
+    {
+      "filename": "maksssksksss695.png",
+      "num_gt": 28,
+      "num_pred": 20,
+      "tp": 19,
+      "fp": 1,
+      "fn": 9
+    },
+    {
+      "filename": "maksssksksss558.png",
+      "num_gt": 17,
+      "num_pred": 17,
+      "tp": 14,
+      "fp": 3,
+      "fn": 3
+    },
+    {
+      "filename": "maksssksksss750.png",
+      "num_gt": 7,
+      "num_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "fn": 3
+    },
+    {
+      "filename": "maksssksksss534.png",
+      "num_gt": 10,
+      "num_pred": 11,
+      "tp": 8,
+      "fp": 3,
+      "fn": 2
+    },
+    {
+      "filename": "maksssksksss797.png",
+      "num_gt": 8,
+      "num_pred": 9,
+      "tp": 6,
+      "fp": 3,
+      "fn": 2
+    },
+    {
+      "filename": "maksssksksss297.png",
+      "num_gt": 16,
+      "num_pred": 16,
+      "tp": 14,
+      "fp": 2,
+      "fn": 2
+    },
+    {
+      "filename": "maksssksksss760.png",
+      "num_gt": 5,
+      "num_pred": 5,
+      "tp": 3,
+      "fp": 2,
+      "fn": 2
+    },
+    {
+      "filename": "maksssksksss253.png",
+      "num_gt": 9,
+      "num_pred": 11,
+      "tp": 8,
+      "fp": 3,
+      "fn": 1
+    },
+    {
+      "filename": "maksssksksss780.png",
+      "num_gt": 8,
+      "num_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "fn": 3
+    }
+  ],
+  "grids": {
+    "success": "artifacts\\eval\\grid_success.png",
+    "crowded": "artifacts\\eval\\grid_crowded.png",
+    "errors": "artifacts\\eval\\grid_errors.png"
+  }
+}
