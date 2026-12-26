@@ -164,10 +164,22 @@ def generate_report(out_path: Path = Path("report/BaoCao_Lab_MaskDetection.docx"
 
     p_sub = doc.add_paragraph()
     p_sub.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p_sub.paragraph_format.space_after = Pt(12)
+    p_sub.paragraph_format.space_after = Pt(10)
     r_sub = p_sub.add_run("Mô hình: YOLO11n (Ultralytics) | Phân loại 2 lớp: with_mask & without_mask | Prototype: Streamlit")
     r_sub.italic = True
     r_sub.font.size = Pt(10.5)
+
+    # Thông tin sinh viên & môn học
+    _add_styled_table(
+        doc,
+        ["Thông tin", "Chi tiết"],
+        [
+            ["Môn học", "Xử lý ảnh"],
+            ["Lớp", "CS406.R11"],
+            ["Sinh viên thực hiện", "Lương Quang Duy"],
+            ["MSSV", "23520368"],
+        ],
+    )
 
     # 1. Giới thiệu bài toán
     doc.add_heading("1. Giới thiệu bài toán", level=1)

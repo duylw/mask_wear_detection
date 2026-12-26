@@ -1,5 +1,9 @@
 # Face Mask Object Detection Lab (YOLO11n + Streamlit)
 
+- **Môn học:** Xử lý ảnh
+- **Lớp:** CS406.R11
+- **Sinh viên:** Lương Quang Duy — **MSSV:** 23520368
+
 Hệ thống phát hiện tình trạng đeo khẩu trang 2 lớp thuần túy (`with_mask`, `without_mask`) sử dụng **YOLO11n (Ultralytics)** trên GPU cục bộ (GTX 1650 4GB), quản lý môi trường bằng **`uv`**, kèm ứng dụng prototype **Streamlit** và script tự động tổng hợp báo cáo Word (`.docx`).
 
 ## Cấu trúc thư mục
