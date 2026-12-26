@@ -169,17 +169,27 @@ def generate_report(out_path: Path = Path("report/BaoCao_Lab_MaskDetection.docx"
     r_sub.italic = True
     r_sub.font.size = Pt(10.5)
 
-    # Thông tin sinh viên & môn học
-    _add_styled_table(
-        doc,
-        ["Thông tin", "Chi tiết"],
-        [
-            ["Môn học", "Xử lý ảnh"],
-            ["Lớp", "CS406.R11"],
-            ["Sinh viên thực hiện", "Lương Quang Duy"],
-            ["MSSV", "23520368"],
-        ],
-    )
+    # Thông tin sinh viên & môn học (dạng dòng chữ gọn gàng, căn giữa)
+    p_meta = doc.add_paragraph()
+    p_meta.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_meta.paragraph_format.space_before = Pt(2)
+    p_meta.paragraph_format.space_after = Pt(14)
+    p_meta.paragraph_format.line_spacing = 1.35
+
+    meta_items = [
+        ("Môn học: ", "Xử lý ảnh", "   |   "),
+        ("Lớp: ", "CS406.R11", "\n"),
+        ("Sinh viên thực hiện: ", "Lương Quang Duy", "   |   "),
+        ("MSSV: ", "23520368", ""),
+    ]
+    for label, value, sep in meta_items:
+        r_lbl = p_meta.add_run(label)
+        r_lbl.bold = True
+        r_lbl.font.size = Pt(10.5)
+        r_lbl.font.color.rgb = RGBColor(50, 50, 50)
+        r_val = p_meta.add_run(value + sep)
+        r_val.font.size = Pt(10.5)
+        r_val.font.color.rgb = RGBColor(30, 30, 30)
 
     # 1. Giới thiệu bài toán
     doc.add_heading("1. Giới thiệu bài toán", level=1)
